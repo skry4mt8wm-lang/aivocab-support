@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Vocab サポート</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      color: #1c1c1e;
+      background: #f2f2f7;
+    }
+    h1 { font-size: 2em; margin-bottom: 4px; }
+    .subtitle { color: #6e6e73; margin-bottom: 40px; }
+    h2 { font-size: 1.2em; margin-top: 40px; border-bottom: 1px solid #d1d1d6; padding-bottom: 8px; }
+    h3 { font-size: 1em; margin-top: 20px; }
+    p, li { line-height: 1.7; color: #3a3a3c; }
+    a { color: #3F51B5; text-decoration: none; }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    .footer { margin-top: 40px; text-align: center; color: #8e8e93; font-size: 0.85em; }
+  </style>
+</head>
+<body>
+  <h1>✨ AI Vocab</h1>
+  <p class="subtitle">英文を貼り付けるだけ。AIが作る自分だけの英英単語帳</p>
+
+  <div class="card">
+    <h2>お問い合わせ</h2>
+    <p>ご質問・不具合のご報告は以下のメールアドレスまでお送りください。</p>
+    <p>📧 <a href="mailto:support@thesmallair.com">support@thesmallair.com</a></p>
+  </div>
+
+  <div class="card">
+    <h2>アプリについて</h2>
+    <p>ニュース記事や洋書などの英文を貼り付ける（またはPDF/テキストファイルを読み込む）と、AIが基礎単語・固有名詞を除いた学習価値のある単語と熟語を抽出し、英英定義・発音記号（IPA）付きの単語帳を自動作成するアプリです。</p>
+    <ul>
+      <li><strong>取り込み</strong> — 英文の貼り付け／PDF・テキストファイルの読み込み。生成はバックグラウンドで進行</li>
+      <li><strong>本文リーダー</strong> — 取り込んだ英文を保存。抽出された単語・熟語がハイライトされ、タップで意味を表示。しおり機能付き</li>
+      <li><strong>単語リスト</strong> — 文節順／ABC順／頻度順の並び替え、文節・章、習得状況での絞り込み</li>
+      <li><strong>フラッシュカード・4択クイズ</strong> — 覚えた単語を自動で記録</li>
+      <li><strong>フリーボード連携</strong> — 本文をA4・14pt・書き込みスペース付きでコピーし、Apple Freeform（フリーボード）に貼り付けてApple Pencilで学習</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>ご利用に必要なもの（重要）</h2>
+    <p>単語帳の生成には、お客様ご自身のAIサービスのAPIキーが必要です。以下のいずれかを設定画面で登録してください。</p>
+    <ul>
+      <li>Anthropic（Claude） — <a href="https://console.anthropic.com/">console.anthropic.com</a></li>
+      <li>Google（Gemini） — <a href="https://aistudio.google.com/">aistudio.google.com</a></li>
+      <li>OpenAI（ChatGPT） — <a href="https://platform.openai.com/">platform.openai.com</a></li>
+    </ul>
+    <p>APIの利用料金は、お客様と各AIサービス提供者との契約に基づき、お客様のアカウントに直接課金されます。本アプリ自体に課金要素はありません。</p>
+  </div>
+
+  <div class="card">
+    <h2>よくある質問</h2>
+    <h3>Q. APIキーはどこに保存されますか？</h3>
+    <p>お使いの端末内にのみ保存されます。開発者のサーバーに送信されることはありません（開発者はサーバーを運用していません）。</p>
+    <h3>Q. 貼り付けた英文はどこかに送信されますか？</h3>
+    <p>単語帳の生成時に、お客様が選択したAIサービス（Anthropic／Google／OpenAI）のAPIへ直接送信されます。それ以外への送信はありません。各サービスでのデータの取り扱いは、各社のプライバシーポリシーをご確認ください。</p>
+    <h3>Q. 著作権のある文章を取り込んでもいいですか？</h3>
+    <p>私的な学習の範囲でご利用ください。取り込んだ本文はお使いの端末内にのみ保存されます。</p>
+    <h3>Q. 学習の記録はどこに保存されますか？</h3>
+    <p>単語帳・本文・習得記録はすべて端末内にのみ保存されます。アプリを削除するとデータも削除されます。</p>
+    <h3>Q. 音声が再生されません。</h3>
+    <p>端末の消音スイッチ・音量設定をご確認ください。読み上げにはOS内蔵の音声合成を使用しています。</p>
+    <h3>Q. スキャンした画像だけのPDFが読み込めません。</h3>
+    <p>本アプリはPDF内のテキストを抽出する方式のため、文字情報を含まない画像のみのPDFには対応していません。</p>
+  </div>
+
+  <div class="card">
+    <h2>プライバシーポリシー</h2>
+    <p>AI Vocab（以下「本アプリ」）について、開発者はユーザーの個人情報を一切収集しません。</p>
+    <ul>
+      <li>開発者がユーザーの情報を収集・保存・第三者提供することは一切ありません（開発者はサーバーを運用していません）</li>
+      <li>APIキー、取り込んだ英文、単語帳、学習記録は端末内にのみ保存されます</li>
+      <li>単語帳の生成時のみ、取り込んだ英文がユーザー自身の選択したAIサービス（Anthropic／Google／OpenAI）のAPIへ端末から直接送信されます。送信されたデータの取り扱いは各社のプライバシーポリシーに従います</li>
+      <li>広告は表示されません。トラッキングも行いません</li>
+    </ul>
+    <p>本ポリシーに関するお問い合わせは上記メールアドレスまでお願いいたします。</p>
+    <h3>Privacy Policy (English)</h3>
+    <p>The developer of AI Vocab does not collect, store, or share any personal data. There is no developer-operated server. Your API keys, imported texts, vocabulary sets, and learning progress are stored only on your device. When you generate a vocabulary set, the imported text is sent directly from your device to the AI service you have chosen (Anthropic, Google, or OpenAI) using your own API key; handling of that data is governed by the respective provider's privacy policy. The app contains no ads and no tracking.</p>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 yuki motoki</p>
+  </div>
+</body>
+</html>
